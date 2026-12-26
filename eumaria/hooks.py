@@ -154,6 +154,8 @@ override_doctype_class = {
 doc_events = {
 	"Patient Appointment": {
 		"validate": ["eumaria.events.patient_appointment.mark_group_session_reminded"],
+		"on_trash": ["eumaria.events.patient_appointment.record_group_session_cancellation"],
+		"after_insert": ["eumaria.events.patient_appointment.clear_group_session_cancellation"],
 	},
 	"Sales Invoice": {
 		"on_cancel": "eumaria.overrides.invoice_creation.on_sales_invoice_cancel",
