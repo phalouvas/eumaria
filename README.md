@@ -9,6 +9,7 @@ Eumaria Physio customizations for ERPNext and Frappe Healthcare. This app extend
 - **SMS suppression**: Skip confirmation SMS on insert and reminder SMS for flagged appointments
 - **Weekly cloning**: Every Sunday, duplicate last week's flagged appointments to the upcoming week at the same weekday/time
 - **Source tracking**: Hidden `group_session_source` Link tracks the origin to avoid duplicate clones
+- **Cancellation memory**: Deleting a group-session appointment records a `Group Session Cancellation` (patient + appointment type + date + time); the weekly carry-over skips those slots and never recreates them (#71)
 - **Calendar integration**: Calendar events continue to be created/updated via the underlying Healthcare logic
 
 #### Patient Assessment Body Map Annotation

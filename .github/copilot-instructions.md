@@ -105,6 +105,7 @@ This is a **monolithic Frappe app** that follows standard Frappe architecture: h
 - Cron job runs every Thursday (`0 0 * * 4`) via `scheduler_events`
 - Clones last week’s flagged appointments forward 7 days
 - Uses `group_session_source` Link field to avoid duplicate clones
+- Deleting a group-session appointment records a `Group Session Cancellation` row (patient + appointment type + date + time); the weekly cloner skips those slots and never recreates them (#71)
 
 ### Body Map Annotation
 - Canvas‑based drawing interface triggered from Patient Assessment
